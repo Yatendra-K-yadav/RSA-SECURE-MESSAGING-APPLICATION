@@ -1,0 +1,7 @@
+Sender: User1
+Receiver: User2
+Timestamp: 2025-10-05 19:49:47
+Message Length: 32 characters
+Ciphertext Length: 256 bytes
+Encryption: RSA-2048 with OAEP padding
+Hash: SHA-256
