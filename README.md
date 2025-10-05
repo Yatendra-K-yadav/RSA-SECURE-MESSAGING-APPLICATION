@@ -145,8 +145,3 @@ This project is for educational purposes.
 
 - [RSA Algorithm](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) by Rivest, Shamir, Adleman
 - [Python Cryptography Library](https://cryptography.io/)
-
-
-- ✅ **Easy to read** - Clear sections with essential information only
-
-Save this as `README.md` and push it to your repository!
